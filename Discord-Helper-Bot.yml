@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  discord-helper:
+    image: discord-helper
+    container_name: discord-helper
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - discord-helper:/app/data
+    environment:
+      - DISCORD_BOT_TOKEN=${DISCORD_BOT_TOKEN}
+      - TZ=${TZ}
+
+volumes:
+  discord-helper:
+    external: true

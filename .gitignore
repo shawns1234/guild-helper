@@ -1,0 +1,13 @@
+# Ignore sensitive or local data
+/app/data/config.json
+data/
+Backups/
+Discord-Helper-Bot.env
+.env
+
+# Python cache
+*.pyc
+__pycache__/
+
+# macOS
+.DS_Store

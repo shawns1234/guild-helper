@@ -1,0 +1,23 @@
+{
+    "movers": {
+        "mover-1": {
+            "source": "Waiting-Room",
+            "dest": "raid",
+            "log_channel": "guest-voice-logging",
+            "auto_enabled": false
+        },
+        "mover-2": {
+            "source": "Waiting-Room",
+            "dest": "m+ 1",
+            "log_channel": "<#1492216470879600815>",
+            "auto_enabled": false
+        }
+    },
+    "admin_roles": ["Officer"],
+    "auto_timer_minutes": 180,
+    "role_notifications": {
+        "enabled": true,
+        "officers_channel": "officers",
+        "watched_roles": ["Guild Applicant", "Guest"]
+    }
+}

@@ -1,0 +1,23 @@
+
+ssh to the RPI
+navigate to home/pi/Documents
+copy bot.py, Dockerfile and requirements.txt to this folder.
+
+run the command:
+docker build -t discord-helper .
+
+Then goto Portainer and create the stack with the yml file info. use the .env file to import env data.
+
+
+For API calls
+
+Use the BarRaider API Ninja action on your Stream Deck.
+Exact settings:
+
+Method: POST
+URL: http://YOUR_RPI_IP:8080/move
+(replace YOUR_RPI_IP with the actual IP address of your Raspberry Pi 5)
+Body: {"mover": "mover-1"}
+Raw Body: Enabled (checkbox if visible)
+Headers: Leave empty (none needed)
+Content-Type: (leave default or set to application/json if the option appears)
